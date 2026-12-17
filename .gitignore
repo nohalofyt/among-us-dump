@@ -1,0 +1,4 @@
+# local dumper / tooling — not part of the dump archive
+tools/
+output/
+*.zip
