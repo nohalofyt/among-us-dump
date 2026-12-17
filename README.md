@@ -81,3 +81,9 @@ dump/
 - `dump.cs` traz `// RVA:` e `// Offset:` para cada método, e `// 0xNN` para cada campo.
 - `script.json` é o artefato para importar símbolos no IDA/Ghidra.
 - `DummyDll/` serve para navegar a hierarquia em dnSpy/ILSpy; não são assemblies executáveis.
+
+## Offsets curados
+
+`offsets/` tem a extração enxuta para uso direto: `amongus_offsets.hpp`, `amongus_offsets.json`
+e o gerador `scripts/gen_offsets.ps1`. Ver `offsets/README.md` para semântica de campo
+estático, RVA e image base.
